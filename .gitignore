@@ -1,0 +1,43 @@
+# macOS files
+.DS_Store
+._*
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Sequencing data
+*.fastq
+*.fastq.gz
+*.fasta
+*.fa
+*.bam
+*.bai
+*.sam
+*.cram
+*.vcf
+*.vcf.gz
+*.bcf
+*.csi
+*.tbi
+*.snf
+
+# PLINK binary files
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+
+# Logs and temporary files
+*.log
+*.out
+*.err
+*.tar.gz
+
+# Credentials
+.env
+*.pem
+*.key
