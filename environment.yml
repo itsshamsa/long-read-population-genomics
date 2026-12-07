@@ -1,0 +1,17 @@
+name: population-genomics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - minimap2
+  - samtools
+  - bcftools
+  - vcftools
+  - plink2
+  - sniffles
+  - gemma

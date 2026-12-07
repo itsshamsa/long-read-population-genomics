@@ -210,3 +210,15 @@ Research interests: comparative genomics,
 immunogenetics, long-read sequencing,
 population genetics and bioinformatics.
 
+
+## Computational Environment
+
+Install the proposed software environment using Conda and Bioconda:
+
+```bash
+conda env create -f environment.yml
+conda activate population-genomics
+```
+
+IGV is installed separately. SLURM is required for HPC job submission.
+The environment specification has not yet been tested across platforms.
