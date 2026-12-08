@@ -202,14 +202,6 @@ the corresponding simulation scripts.
 Raw sequencing data and unpublished research
 datasets are not distributed in this repository.
 
-## Author
-
-Shamsa Batool, PhD
-
-Research interests: comparative genomics,
-immunogenetics, long-read sequencing,
-population genetics and bioinformatics.
-
 
 ## Computational Environment
 
