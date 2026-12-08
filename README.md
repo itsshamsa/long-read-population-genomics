@@ -214,3 +214,20 @@ conda activate population-genomics
 
 IGV is installed separately. SLURM is required for HPC job submission.
 The environment specification has not yet been tested across platforms.
+
+## Genotype Imputation and Statistical Haplotype Phasing
+
+Reference-based imputation and statistical phasing using Beagle 5.5 and publicly available chromosome 22 data from the 1000 Genomes Project.
+
+### Key results
+
+- 80 reference individuals and 19 target individuals.
+- 956 masked SNPs successfully imputed.
+- Overall genotype concordance: 94.04%.
+- Non-reference genotype concordance: 88.90%.
+- Mean empirical dosage R²: 0.7866.
+- Statistical phasing switch error rate: 4.45%.
+
+The analysis includes allele-frequency-dependent imputation evaluation, empirical dosage validation, haplotype reconstruction and five scientific visualizations.
+
+[Explore the imputation and phasing workflow](imputation_and_phasing/README.md)
