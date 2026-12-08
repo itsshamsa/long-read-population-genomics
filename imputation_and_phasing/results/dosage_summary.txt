@@ -1,0 +1,5 @@
+Evaluated SNPs: 812
+Skipped SNPs: 144
+Mean estimated DR2: 0.8793
+Mean empirical R2: 0.7866
+Correlation between quality metrics: 0.7410

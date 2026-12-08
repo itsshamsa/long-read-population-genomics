@@ -1,0 +1,6 @@
+Individuals: 19
+Heterozygous sites: 21654
+Evaluated transitions: 21635
+Switch errors: 962
+Discordant genotypes: 0
+Overall switch error rate: 4.4465%

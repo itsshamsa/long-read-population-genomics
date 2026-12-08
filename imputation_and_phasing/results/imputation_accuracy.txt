@@ -1,0 +1,8 @@
+Evaluated markers: 956
+Evaluated genotypes: 18164
+Correct genotypes: 17081
+Incorrect genotypes: 1083
+Missing genotypes: 0
+Overall concordance: 94.04%
+Non-reference genotypes: 6793
+Non-reference concordance: 88.90%
